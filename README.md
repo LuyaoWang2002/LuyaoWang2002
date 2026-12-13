@@ -1,16 +1,17 @@
-## Hi there 👋
+# Luyao Wang
 
-<!--
-**LuyaoWang2002/LuyaoWang2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on Python projects that connect civil infrastructure and data analysis. My coursework includes web applications, data visualization, and applied machine learning.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Weather Log](https://github.com/LuyaoWang2002/weather-project)
+
+A Django application that fetches current temperatures from Open-Meteo on demand, saves readings, and displays temperature history in a Chart.js dashboard. Readings can be exported to Excel. The project includes a Docker image, a GitHub Actions workflow, and pytest tests.
+
+### [Concrete Strength Prediction](https://github.com/LuyaoWang2002/assignment-6-scikit)
+
+A Python coursework project that uses pandas and a scikit-learn random forest to predict concrete compressive strength from mix ingredients and curing age.
+
+## Tools
+
+Python · Django · SQLite · pandas · scikit-learn · Chart.js · Docker · GitHub Actions
